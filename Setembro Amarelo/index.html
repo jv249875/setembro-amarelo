@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setembro Amarelo</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <header>
+        <h1>"Cuidar da Mente, Valorizar a Vida"</h1>
+        <p>É um momento especial para regar nossas emoções, adubar nossos pensamentos e cuidar de nossa saúde mental.</p>
+    </header>
+
+    <nav>
+        <button class="tablink active" onclick="openTab(event, 'autocuidado')">Autocuidado</button>
+        <button class="tablink" onclick="openTab(event, 'Historias')">Depoimentos</button>
+        <button class="tablink" onclick="openTab(event, 'Ajuda')">Ajuda</button>
+        <button class="tablink" onclick="openTab(event, 'sobre')">Sobre o Setembro Amarelo</button>
+    </nav>
+    <div class="janela">
+    <div id="autocuidado" class="content active">
+        <h2> Dicas de Autocuidado</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="descanso.png" alt="Descanso e sono">
+                <p><strong>Durma bem:</strong> O sono é essencial para o equilíbrio emocional. Estabeleça uma rotina de descanso.</p>
+            </div>
+            <div class="card">
+                <img src="caminhada.png" alt="Exercício físico">
+                <p><strong>Movimente-se:</strong> Caminhadas, dança ou esportes ajudam a reduzir o estresse e melhorar o humor.</p>
+            </div>
+            <div class="card">
+                <img src="conversa.png" alt="Conversa com amigos">
+                <p><strong>Converse:</strong> Falar com alguém de confiança pode aliviar o peso emocional. Você não está sozinho(a).</p>
+            </div>
+        </div>
+    </div>
+    <div id="Historias" class="content">
+        <h2>Frases e Inspirações</h2>
+        <p>Conheça histórias de pessoas que enfrentaram momentos difíceis, buscaram ajuda e superaram a crise. O apoio é fundamental para a recuperação e a renovação da esperança.</p>
+        <div class="grid">
+            <div class="card">
+                <a href="https://www.selounicef.org.br/noticias/setembro-amarelo-saude-mental-de-meninos-e-meninas-e-destaque-no-selo-unicef?utm_source=chatgpt.com" target="_blank">Clique aqui para visitar selounicef</a> 
+                <p>Luana 18 anos- Durante muito tempo eu escondi meus sentimentos atrás de um sorriso. Parecia mais fácil fingir que estava tudo bem do que explicar o que estava acontecendo por dentro. Mas a dor silenciosa começou a pesar mais do que eu conseguia carregar sozinho.
+                    Foi quando, num momento de coragem, resolvi conversar com um amigo. Ele não tinha todas as respostas — e nem precisava. Só de ser ouvido sem julgamento, me senti menos sozinho.
+                    Depois disso, procurei ajuda profissional. Descobri que falar é libertador. Não resolvi tudo de uma vez, mas dei o primeiro passo. Hoje entendo que cuidar da mente é tão importante quanto cuidar do corpo.
+                    Se você está passando por um momento difícil, saiba que não é fraqueza pedir ajuda. É um ato de amor — por você mesmo.
+                </p>
+            </div>
+            <div class="card">
+                <a href="https://abrases.org.br/setembro-amarelo/#depoimentos">Clique para visitar abrases</a>
+                <p>Ana Paula- Durante muito tempo, carreguei uma tristeza que não sabia explicar. Achava que era fraqueza, que era coisa da minha cabeça. Evitava falar sobre isso, até que um dia não consegui mais fingir. Foi quando uma amiga percebeu meu silêncio e me encorajou a buscar ajuda. Comecei a fazer terapia e entendi que tudo bem não estar bem o tempo todo. Aprendi a me escutar, a respeitar meus limites e a pedir ajuda. Hoje, sigo em tratamento, com altos e baixos, mas com esperança. Falar salvou a minha vida. Que a gente nunca subestime a dor do outro.</p>
+            </div>
+        </div>
+    </div>
+    <div id="Ajuda" class="content">
+        <h3>Como Ajudar: Apoio e Recursos</h3>
+        <div class="grid">
+            <div class="card">
+                <img src="Contato.png" alt="Apoio Telefônico">
+                <p>Ligue 188 - CVV (Centro de Valorização da Vida): O CVV oferece apoio emocional gratuito 24 horas por dia, 7 dias por semana. Você não está sozinho!</p>
+            </div>
+            <div class="card">
+                <img src="Apoio.png" alt="Apoio Psicoterapêutico">
+                <p>Procure ajuda profissional: Psicólogos e psiquiatras especializados podem ajudar no tratamento de transtornos emocionais e mentais.</p>
+            </div>
+            <div class="card">
+                <img src="Apoiogru.png" alt="Apoio em Grupo">
+                <p>Grupos de apoio: Participar de grupos de apoio pode ajudar a fortalecer a rede de apoio emocional, ouvindo e sendo ouvido por pessoas que enfrentam desafios semelhantes.</p>
+            </div>
+        </div>
+    </div>
+    <div id="sobre" class="content">
+        <h2>Sobre o Setembro Amarelo</h2>
+        <p>O movimento do Setembro Amarelo surgiu em 2015, com o objetivo de alertar a população sobre a prevenção do suicídio, disseminando informações e promovendo a valorização da vida. O amarelo foi escolhido como a cor símbolo do movimento devido à sua relação com a luz, simbolizando a esperança e a vida.</p>
+
+        <h3>Objetivos da Campanha</h3>
+        <ul>
+            <li>Conscientizar sobre os riscos do suicídio e seus fatores de risco.</li>
+            <li>Promover a importância do apoio emocional e psicológico.</li>
+            <li>Combater o estigma relacionado à saúde mental.</li>
+        </ul>
+
+        <h3>O que você pode fazer</h3>
+        <p>Você pode ajudar compartilhando informações, ouvindo e apoiando pessoas que precisam de ajuda, ou ainda, oferecendo seu tempo para apoiar instituições e iniciativas voltadas para a saúde mental.</p>
+    </div>
+    </div>
+
+    <script>
+        function openTab(evt, tabName) {
+            let i, contents, tablinks;
+            contents = document.getElementsByClassName("content");
+            for (i = 0; i < contents.length; i++) {
+                contents[i].style.display = "none";
+                contents[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tablink");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+        
+        // Ativar a primeira aba ao carregar a página (se ainda não estiver ativa)
+        document.addEventListener('DOMContentLoaded', () => {
+            const firstTab = document.querySelector('.tablink');
+            const firstContent = document.querySelector('.content');
+            if (firstTab && firstContent && !firstContent.classList.contains('active')) {
+                openTab({ currentTarget: firstTab }, firstContent.id);
+            }
+        });
+    </script>
+
+</body>
+</html>
+
+
+ 
